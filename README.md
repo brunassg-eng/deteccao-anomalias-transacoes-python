@@ -75,7 +75,7 @@ Por isso, a avaliação foca na **classe `1` (fraude)**:
 - Testei o `GridSearchCV` combinando `model__C` e `model__class_weight` dentro do `Pipeline` e registrei o trade-off real entre `recall` muito alto e excesso de alarmes falsos.
 - Comentei todas as células do notebook passo a passo para facilitar o estudo e a revisão.
 
-*(Personalize esta seção com as suas próprias impressões e o que mais te surpreendeu no projeto!)*
+Achei muito interessante comparar as diferenças de acertos entre os modelos na prática e perceber como o recall e a precision contam uma história bem diferente da acurácia.
 
 ---
 
